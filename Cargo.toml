@@ -1,0 +1,13 @@
+[package]
+name = "blueshift_vault"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pinocchio = "0.10.2"
+pinocchio-system = "0.5.0"
+# Enables find_program_address on host (for check/test); pinocchio already has it for bpf/solana
+solana-address = { version = "2.0", features = ["curve25519"] }
+
+[lib]
+crate-type = ["lib", "cdylib"]
